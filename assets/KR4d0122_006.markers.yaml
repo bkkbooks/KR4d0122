@@ -135,6 +135,7 @@ markers:
       ', id: KR4d0122_krp_006-bkkkrnewl24}
   - {type: line-break, offset: 336, content: '', id: KR4d0122_WYG_006-2a07}
   - {type: punctuation, offset: 355, content: (, id: KR4d0122_krp_006-bkkpn1}
+  - {type: voice, offset: 355, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 356, content: /, id: KR4d0122_krp_006-bkkpn2}
   - {type: punctuation, offset: 356, content: ), id: KR4d0122_krp_006-bkkpn3}
   - {type: 'kr:newline', offset: 357, content: '
@@ -225,6 +226,7 @@ markers:
       ', id: KR4d0122_krp_006-bkkkrnewl41}
   - {type: line-break, offset: 589, content: '', id: KR4d0122_WYG_006-3a06}
   - {type: punctuation, offset: 600, content: (, id: KR4d0122_krp_006-bkkpn4}
+  - {type: voice, offset: 600, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 601, content: /, id: KR4d0122_krp_006-bkkpn5}
   - {type: punctuation, offset: 601, content: ), id: KR4d0122_krp_006-bkkpn6}
   - {type: 'kr:newline', offset: 610, content: '
@@ -640,6 +642,7 @@ markers:
   - {type: substitution, offset: 1846, original: 収, replacement: 收, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19851}}
   - {type: substitution, offset: 1848, original: 閒, replacement: 間, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16567}}
   - {type: punctuation, offset: 1857, content: (, id: KR4d0122_krp_006-bkkpn7}
+  - {type: voice, offset: 1857, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1858, content: /, id: KR4d0122_krp_006-bkkpn8}
   - {type: punctuation, offset: 1858, content: ), id: KR4d0122_krp_006-bkkpn9}
   - {type: 'kr:newline', offset: 1860, content: '
@@ -1455,4 +1458,4 @@ markers:
 
       ', id: KR4d0122_krp_006-bkkkrnewl287}
   back: []
-hash: sha256:74115405acff7212af69bfcf74c62a1401a1380081e16edb20f2fb00901dcd7d
+hash: sha256:fdfc38666fac30591f6c124fc7445de12ac8fef769e16c39cd2a53503aebf4f7

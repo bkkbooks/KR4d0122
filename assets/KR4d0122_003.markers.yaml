@@ -146,6 +146,7 @@ markers:
   - {type: substitution, offset: 366, original: 邨, replacement: 村, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16490}}
   - {type: substitution, offset: 376, original: 嘑, replacement: 呼, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16702}}
   - {type: punctuation, offset: 377, content: (, id: KR4d0122_krp_003-bkkpn1}
+  - {type: voice, offset: 377, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 378, content: /, id: KR4d0122_krp_003-bkkpn2}
   - {type: punctuation, offset: 378, content: ), id: KR4d0122_krp_003-bkkpn3}
   - {type: 'kr:newline', offset: 381, content: '
@@ -1199,6 +1200,7 @@ markers:
   - {type: line-break, offset: 3640, content: '', id: KR4d0122_WYG_003-13b07}
   - {type: substitution, offset: 3642, original: 游, replacement: 遊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17515}}
   - {type: punctuation, offset: 3654, content: (, id: KR4d0122_krp_003-bkkpn4}
+  - {type: voice, offset: 3654, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 3655, content: /, id: KR4d0122_krp_003-bkkpn5}
   - {type: punctuation, offset: 3655, content: ), id: KR4d0122_krp_003-bkkpn6}
   - {type: 'kr:newline', offset: 3661, content: '
@@ -1323,6 +1325,7 @@ markers:
   - {type: line-break, offset: 3989, content: '', id: KR4d0122_WYG_003-15a04}
   - {type: substitution, offset: 3995, original: 歩, replacement: 步, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20787}}
   - {type: punctuation, offset: 4000, content: (, id: KR4d0122_krp_003-bkkpn7}
+  - {type: voice, offset: 4000, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 4001, content: /, id: KR4d0122_krp_003-bkkpn8}
   - {type: punctuation, offset: 4001, content: ), id: KR4d0122_krp_003-bkkpn9}
   - {type: 'kr:newline', offset: 4010, content: '
@@ -1581,4 +1584,4 @@ markers:
 
       ', id: KR4d0122_krp_003-bkkkrnewl305}
   back: []
-hash: sha256:b7cdc4884e97eaed20fe76ce4817c0e2b921130341c1602ac3f4c5d03971de5b
+hash: sha256:5adb1f5868ac9de5dbe1f0d5b7e386618560885e4a80db8a1cbc0478008bc8a3
